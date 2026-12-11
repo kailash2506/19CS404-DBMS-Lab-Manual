@@ -1,4 +1,6 @@
 # Experiment 5: Subqueries and Views
+## NAME : KAILASH KUMAR S
+## REG : 212223220041
 
 ## AIM
 To study and implement subqueries and views.
@@ -178,6 +180,9 @@ select * from customers where salary>1500;
 
 <img width="904" height="531" alt="image" src="https://github.com/user-attachments/assets/31d27400-5349-4159-879e-2e037b1441a6" />
 
+## Screenshot of Module SEB Completion Grades
+
+<img width="1301" height="801" alt="image" src="https://github.com/user-attachments/assets/8fca1204-ff07-4942-9efd-eab5e5c2f750" />
 
 
 ## RESULT
