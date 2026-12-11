@@ -1,4 +1,6 @@
 # Experiment 4: Aggregate Functions, Group By and Having Clause
+## NAME : KAILASH KUMAR S
+## REG : 212223220041
 
 ## AIM
 To study and implement aggregate functions, GROUP BY, and HAVING clause with suitable examples.
@@ -170,6 +172,10 @@ select jdate , MIN(workhour) from employee1 group by jdate having MIN(workhour)<
 **Output:**
 
 <img width="632" height="370" alt="image" src="https://github.com/user-attachments/assets/9e096d41-5ce5-4059-a4c7-ca3a1b1340fd" />
+
+## Screenshot of Module 2 SEB Completion Grades
+
+<img width="1301" height="801" alt="image" src="https://github.com/user-attachments/assets/ed1af17e-cf32-4ba5-ab56-4fbef2b95011" />
 
 
 
