@@ -1,4 +1,6 @@
 # Experiment 3: DML Commands
+## NAME : KAILASH KUMAR S
+## REG : 212223220041
 
 ## AIM
 To study and implement DML (Data Manipulation Language) commands.
@@ -55,6 +57,7 @@ select * from customer where grade>100;
 ```
 
 **Output:**
+
 <img width="863" height="436" alt="image" src="https://github.com/user-attachments/assets/6457a3dc-e05a-461a-bb15-55a4424afb7e" />
 
 
@@ -186,6 +189,11 @@ where (strftime('%Y','2023-12-30')-strftime('%Y',BirthDate))>50;
 **Output:**
 
 <img width="847" height="573" alt="image" src="https://github.com/user-attachments/assets/504d7224-cbb5-4159-8308-4fadfe65c721" />
+
+## Screenshot of Module 2 SEB Completion Grades
+
+<img width="1301" height="801" alt="image" src="https://github.com/user-attachments/assets/c939272d-7d2b-45b0-be58-c520562f7e03" />
+
 
 ## RESULT
 Thus, the SQL queries to implement DML commands have been executed successfully.
