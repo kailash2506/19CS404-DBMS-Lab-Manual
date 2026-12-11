@@ -1,5 +1,6 @@
 # ER Diagram Workshop – Submission Template
-
+## NAME : KAILASH KUMAR S
+## REG : 212223220041
 ## Objective
 To understand and apply ER modeling concepts by creating ER diagrams for real-world applications.
 
@@ -25,6 +26,9 @@ FlexiFit Gym wants a database to manage its members, trainers, and fitness progr
 
   
 <img width="682" height="742" alt="image" src="https://github.com/user-attachments/assets/e5421ea5-db34-48dd-93d1-a2493543b6f5" />
+
+<img width="1491" height="833" alt="image" src="https://github.com/user-attachments/assets/cd64604a-5b86-4a20-9bf7-742026083efe" />
+
 
 
 ### Entities and Attributes
@@ -84,6 +88,9 @@ The Central Library wants to manage book lending and cultural events.
 <img width="1528" height="853" alt="image" src="https://github.com/user-attachments/assets/52a00a8d-6135-4b79-8fa3-be526393834e" />
 
 
+<img width="1600" height="921" alt="image" src="https://github.com/user-attachments/assets/8ed10ff2-1978-4cdd-8dc4-d09c69ae41b0" />
+
+
 ### Entities and Attributes
 
 | Entity  | Attributes (PK, FK)                                                    | Notes                  |
@@ -139,6 +146,9 @@ A popular restaurant wants to manage reservations, orders, and billing.
 
 
 <img width="993" height="941" alt="image" src="https://github.com/user-attachments/assets/590e3723-4d3c-4e12-afc9-46a1964fadb1" />
+
+
+<img width="1565" height="919" alt="image" src="https://github.com/user-attachments/assets/d1651e3c-0c95-4918-9c46-e6edf95079aa" />
 
 
 ### Entities and Attributes
