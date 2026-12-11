@@ -1,5 +1,6 @@
 # Experiment 7: PL/SQL – Variables, Control Structures and Loops
-
+## NAME : KAILASH KUMAR S
+## REG : 212223220041
 ## AIM
 To write and execute simple PL/SQL programs using variables, loops, and conditional statements.
 
