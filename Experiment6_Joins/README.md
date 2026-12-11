@@ -1,4 +1,6 @@
 # Experiment 6: Joins
+## NAME : KAILASH KUMAR S
+## REG : 212223220041
 
 ## AIM
 To study and implement different types of joins.
@@ -156,7 +158,8 @@ WHERE p.date_of_birth > '1990-01-01';
 
 **Output:**
 
-![Screenshot](join8.png)
+<img width="788" height="636" alt="image" src="https://github.com/user-attachments/assets/30d65f48-187d-4dda-8bd8-da6a63c423be" />
+
 
 **Question 8**
 <img width="788" height="636" alt="image" src="https://github.com/user-attachments/assets/61d4b226-bf54-4e5f-b74a-9548d4e9707e" />
@@ -171,6 +174,7 @@ WHERE p.first_name = 'Alice';
 ```
 
 **Output:**
+
 
 <img width="837" height="435" alt="image" src="https://github.com/user-attachments/assets/7ab1c384-537a-4245-8acc-e203f9d85b49" />
 
@@ -188,6 +192,7 @@ ON p.patient_id = a.patient_id;
 ```
 
 **Output:**
+
 <img width="832" height="554" alt="image" src="https://github.com/user-attachments/assets/7d14d56a-2201-4fb3-b68d-4b266d1e7d07" />
 
 
@@ -208,6 +213,9 @@ WHERE c.city = s.city;
 
 <img width="761" height="523" alt="image" src="https://github.com/user-attachments/assets/785b5424-3a63-4e62-b501-9177cd4c2698" />
 
+## Screenshot of Module 5 SEB Completion Grades
+
+<img width="1301" height="801" alt="image" src="https://github.com/user-attachments/assets/2f299c17-0361-4f70-953a-6c4f3d1a1eda" />
 
 
 ## RESULT
