@@ -1,4 +1,6 @@
 # Experiment 8: PL/SQL Cursor Programs
+## NAME : KAILASH KUMAR S
+## REG : 212223220041
 
 ## AIM
 To write and execute PL/SQL programs using cursors and exception handling to manage runtime errors effectively and display appropriate messages.
